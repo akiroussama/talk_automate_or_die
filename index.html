@@ -297,55 +297,20 @@ D:\doctorat\these\JUST_FOR_HUMAN\05_PRESENTATIONS\defense_slides_FINAL.pdf
   <div class="say xl acc frag">Il est arrêté.</div>
 </section>
 
-<!-- 23 · MERCI -->
-<section class="slide" data-sec="5 · la preuve">
-  <div class="say xl">Merci.</div>
-  <div class="sub mono">Le script, le journal et ce deck sont gelés depuis le 15 juillet, 20 h 00.</div>
-</section>
-
-<!-- 24 · BLOC A -->
-<section class="slide" data-sec="bloc a · deux fronts" id="blocA">
-  <div class="eyebrow"><b>Pièce</b> — git log · 24 mars - 2 avril</div>
-  <h2 class="title">Six jours, <span class="acc">558 commits</span> — pendant les cours</h2>
-  <div class="chart" id="c-mars" role="img" aria-label="Commits par jour fin mars, pic à 143 le 28 mars"></div>
-</section>
-
-<section class="slide" data-sec="bloc a · deux fronts">
-  <div class="eyebrow"><b>Pièce</b> — git log · thèse</div>
-  <h2 class="title">La neuvième review « finale »</h2>
-  <div class="term"><span class="h">09494d5</span>  <span class="t">2026-03-28 23:38</span>  docs: External review #9 (Opus MAX #2)
-         — FINAL review, grand convergence</div>
-</section>
-
-<!-- 26 · BLOC B -->
-<section class="slide" data-sec="bloc b · lever du soleil" id="blocB">
-  <div class="eyebrow"><b>Pièce</b> — git log · formation, nuit du 2 au 3 juin</div>
-  <h2 class="title">Les supports du jour 3, poussés <span class="bad">pendant le jour 3</span></h2>
-  <div class="chart" id="c-nuit" role="img" aria-label="Chronologie de la nuit du 2 au 3 juin, commits jusqu'au matin"></div>
-</section>
-
+<!-- 23 · MAÎTRISE -->
 <section class="slide" data-sec="bloc b · lever du soleil">
   <div class="say">Vérifier protège le livrable.</div>
   <div class="say acc frag">Geler protège le temps de le maîtriser.</div>
 </section>
 
-<!-- 28 · BLOC C -->
-<section class="slide" data-sec="bloc c · rabit" id="blocC">
-  <div class="eyebrow"><b>Pièce</b> — système de fichiers · 11-12 juillet</div>
-  <h2 class="title">Quatre incarnations, 48 heures</h2>
-  <div class="filelist">rabit_AI/                          modifié le 12/07 à 09:55
-rabit/                             premier commit le 11/07 à 00:52 — <span class="hl">release 0.2.0 le jour même</span>
-rabit-next-stale-codex-20260711/   rangé le 11/07 à 21:52
-rabit-next/                        créé le 12/07 à 10:03 — <span class="hl">0 commit</span>, playbook de 36 Ko</div>
-</section>
-
+<!-- 24 · RABIT-NEXT -->
 <section class="slide" data-sec="bloc c · rabit">
   <div class="eyebrow"><b>Pièce</b> — INCIDENTS.md · rabit-next · 12 juillet, 13 h 24</div>
   <div class="say" style="font-size:clamp(1.6rem,5vmin,3.8rem)">« chaque incident produit une règle mécanique — <span class="acc">jamais une résolution de volonté</span> »</div>
   <div class="sub">36 Ko de méthode. 0 commit.</div>
 </section>
 
-<!-- 30 · À PROPOS -->
+<!-- 25 · À PROPOS -->
 <section class="slide" data-sec="épilogue · à propos">
   <div class="eyebrow"><b>À propos</b> — Oussama Akir</div>
   <div class="profile-layout">
@@ -367,7 +332,7 @@ rabit-next/                        créé le 12/07 à 10:03 — <span class="hl"
   </div>
 </section>
 
-<!-- 31 · UNIVERSITÉ DE TOKYO -->
+<!-- 26 · UNIVERSITÉ DE TOKYO -->
 <section class="slide" data-sec="épilogue · université de tokyo">
   <div class="eyebrow"><b>Programme d'excellence</b> — IA &amp; Data Science</div>
   <div class="tokyo-layout">
@@ -390,7 +355,7 @@ rabit-next/                        créé le 12/07 à 10:03 — <span class="hl"
   </div>
 </section>
 
-<!-- 32 · CÉRÉMONIE -->
+<!-- 27 · CÉRÉMONIE -->
 <section class="slide video-slide" data-sec="épilogue · cérémonie">
   <div class="eyebrow"><b>GCI World 2026</b> — Award Ceremony</div>
   <div class="video-heading">
@@ -408,6 +373,12 @@ rabit-next/                        créé le 12/07 à 10:03 — <span class="hl"
       allowfullscreen>
     </iframe>
   </div>
+</section>
+
+<!-- 28 · MERCI -->
+<section class="slide" data-sec="épilogue · merci">
+  <div class="say xl">Merci.</div>
+  <div class="sub mono">Le script, le journal et ce deck sont gelés depuis le 15 juillet, 20 h 00.</div>
 </section>
 
 <footer><span id="sec"></span><span id="pos"></span></footer>
@@ -483,66 +454,11 @@ function txt(x,y,s,fill,size,anchor,bold,mono){
   w.textContent=s;
 })();
 
-/* Bloc A — commits/jour fin mars (source : git log doctorat/these) */
-(function(){
-  var d=[["24",10],["25",106],["26",34],["27",132],["28",143],["29",109],["30",34],["31",4],["01",32],["02",10]];
-  var W=1120,H=430,pb=52,pt=40,bw=72,gap=32,x0=40,max=150;
-  var svg=el("svg",{viewBox:"0 0 "+W+" "+H});
-  [50,100,150].forEach(function(g){
-    var y=H-pb-(g/max)*(H-pb-pt);
-    svg.appendChild(el("line",{x1:8,y1:y,x2:W-4,y2:y,stroke:C.line,"stroke-width":1}));
-    svg.appendChild(txt(8,y-6,String(g),C.ink3,15));
-  });
-  d.forEach(function(p,i){
-    var x=x0+i*(bw+gap), v=p[1], bh=(v/max)*(H-pb-pt), y=H-pb-bh;
-    var main=(v===143);
-    svg.appendChild(el("path",{d:"M"+x+" "+(H-pb)+" V"+(y+4)+" Q"+x+" "+y+" "+(x+4)+" "+y+" H"+(x+bw-4)+" Q"+(x+bw)+" "+y+" "+(x+bw)+" "+(y+4)+" V"+(H-pb)+" Z",
-      fill:main?C.acc:C.data}));
-    if(main)svg.appendChild(txt(x+bw/2,y-12,"143",C.acc,24,"middle",true));
-    svg.appendChild(txt(x+bw/2,H-pb+28,p[0],main?C.acc:C.ink3,17,"middle",main));
-    if(i===1){svg.appendChild(txt(x+bw/2,y-14,"meeting",C.ink3,16,"middle"));}
-  });
-  svg.appendChild(el("line",{x1:8,y1:H-pb,x2:W-4,y2:H-pb,stroke:C.ink3,"stroke-width":1}));
-  svg.appendChild(txt(x0,H-8,"commits par jour — mars vers avril",C.ink3,16));
-  document.getElementById("c-mars").appendChild(svg);
-})();
-
-/* Bloc B — nuit du 2 au 3 juin (source : git log training) */
-(function(){
-  var W=1120,H=340,y=170,x0=40,x1=1080,t0=21,t1=39; /* 21h -> 15h (J+1 = +24) */
-  function X(hh){return x0+((hh-t0)/(t1-t0))*(x1-x0);}
-  var svg=el("svg",{viewBox:"0 0 "+W+" "+H});
-  svg.appendChild(el("line",{x1:x0,y1:y,x2:x1,y2:y,stroke:C.ink3,"stroke-width":1.5}));
-  [21,24,27,30,33,36,39].forEach(function(hh){
-    var lab=(hh%24)+" h";
-    svg.appendChild(el("line",{x1:X(hh),y1:y-5,x2:X(hh),y2:y+5,stroke:C.ink3,"stroke-width":1}));
-    svg.appendChild(txt(X(hh),y+30,lab,C.ink3,16,"middle"));
-  });
-  svg.appendChild(txt(X(24),y+52,"3 juin",C.ink3,15,"middle"));
-  /* la gate : la salle ouvre */
-  svg.appendChild(el("line",{x1:X(33),y1:y-96,x2:X(33),y2:y+8,stroke:C.acc,"stroke-width":2,"stroke-dasharray":"7 6"}));
-  svg.appendChild(txt(X(33),y-108,"9 h — la salle ouvre",C.acc,19,"middle",true));
-  /* bande supports J3 : 08:51 -> 10:51 */
-  svg.appendChild(el("rect",{x:X(32.85),y:y-58,width:X(34.85)-X(32.85),height:26,rx:5,
-    fill:"rgba(229,72,77,.28)",stroke:C.bad,"stroke-width":1}));
-  svg.appendChild(txt((X(32.85)+X(34.85))/2,y-70,"supports du J3",C.bad,17,"middle",true));
-  var ev=[[21.95,"21:57"],[26.22,"02:13"],[27.45,"03:27"],[28.5,"04:30"],[30.08,"06:05"],[30.52,"06:31"]];
-  ev.forEach(function(p,i){
-    svg.appendChild(el("circle",{cx:X(p[0]),cy:y,r:7,fill:C.data}));
-    svg.appendChild(txt(X(p[0]),y-16-(i%2?26:0),p[1],C.ink2,16,"middle"));
-  });
-  svg.appendChild(txt(X(30.52),y-68,"« finir les TP J2 »",C.ink2,16,"middle"));
-  svg.appendChild(el("circle",{cx:X(38.37),cy:y,r:7,fill:C.good}));
-  svg.appendChild(txt(X(38.37),y-16,"14:22 bilan",C.good,16,"middle"));
-  svg.appendChild(txt(x0,H-10,"un point = un commit — nuit du 2 au 3 juin",C.ink3,16));
-  document.getElementById("c-nuit").appendChild(svg);
-})();
-
 /* navigation */
 (function(){
   var slides=[].slice.call(document.querySelectorAll(".slide"));
   var pos=document.getElementById("pos"), sec=document.getElementById("sec");
-  var i=0, back=null;
+  var i=0;
   function frags(s){return [].slice.call(s.querySelectorAll(".frag"));}
   function show(n,allFrags){
     i=Math.max(0,Math.min(slides.length-1,n));
@@ -562,16 +478,11 @@ function txt(x,y,s,fill,size,anchor,bold,mono){
     if(f.length){f[f.length-1].classList.remove("on");return;}
     show(i-1,true);
   }
-  function jump(id){var t=document.getElementById(id);if(!t)return;back=i;show(slides.indexOf(t),false);}
   document.addEventListener("keydown",function(e){
     if(e.key==="ArrowRight"||e.key===" "||e.key==="PageDown"){e.preventDefault();next();}
     else if(e.key==="ArrowLeft"||e.key==="PageUp"){e.preventDefault();prev();}
     else if(e.key==="Home")show(0,false);
     else if(e.key==="End")show(slides.length-1,true);
-    else if(e.key==="a"||e.key==="A")jump("blocA");
-    else if(e.key==="b"||e.key==="B")jump("blocB");
-    else if(e.key==="c"||e.key==="C")jump("blocC");
-    else if(e.key==="Backspace"&&back!==null){e.preventDefault();show(back,true);back=null;}
   });
   document.addEventListener("click",function(e){
     if(e.target.closest("a"))return;
